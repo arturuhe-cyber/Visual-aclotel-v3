@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "aclotel",
+  "version": "${version}",
+  "name": "AcLoTeL Visual",
+  "description": "Клиентские визуалы, HUD и утилиты в прозрачном стиле.",
+  "authors": ["AcLoTeL"],
+  "license": "All-Rights-Reserved",
+  "icon": "assets/aclotel/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.aclotel.visual.AcLotelClient"]
+  },
+  "mixins": ["aclotel.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
